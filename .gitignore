@@ -10,7 +10,5 @@ yarn-debug.log*
 yarn-error.log*
 playwright-report
 test-results
-.env
 .env.example
-.env.local
-.env.production
+config.bat
